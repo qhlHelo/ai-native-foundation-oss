@@ -1,6 +1,6 @@
 # AI Native Foundation
 
-**Public edition: v1.0.0** (candidate until approved, merged and released) · **Internal frozen source: 4.3.1**. [Public version policy and release notes](CHANGELOG.md) · [VERSION](VERSION).
+**Public edition: v1.0.0** · **Internal frozen source: 4.3.1**. [GitHub Releases](https://github.com/qhlHelo/ai-native-foundation-oss/releases) records authoritative publication status. [Public version policy and release notes](CHANGELOG.md) · [VERSION](VERSION).
 
 **Local-first orchestration for reliable agent work.**
 

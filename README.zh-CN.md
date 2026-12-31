@@ -1,6 +1,6 @@
 # AI Native Foundation | AI 原生轻量基础架构
 
-**公开版：v1.0.0**（获批准、合并并正式发行前为候选版） · **内部冻结来源：4.3.1**。[公开版本策略与发行说明](CHANGELOG.zh-CN.md) · [VERSION](VERSION)。
+**公开版：v1.0.0** · **内部冻结来源：4.3.1**。正式发行状态以 [GitHub Releases](https://github.com/qhlHelo/ai-native-foundation-oss/releases) 为准。[公开版本策略与发行说明](CHANGELOG.zh-CN.md) · [VERSION](VERSION)。
 
 **可靠 Agent 工作的本地优先编排架构。**
 

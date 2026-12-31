@@ -4,9 +4,9 @@
 
 The public release line and the original internal architecture source line are independent. [VERSION](VERSION) records the target public version; a published Git tag and GitHub Release establish the formal release, not a version declaration in a draft PR. Internal source provenance remains pinned in [SOURCE-PINS.json](SOURCE-PINS.json).
 
-## v1.0.0 — first formal public release candidate
+## v1.0.0 — first public edition
 
-**Status:** candidate until the exact revision is approved and merged, and the public `v1.0.0` tag and Release are created. No formal `v1.0.0` release is claimed at this candidate stage.
+**Publication status:** the public `v1.0.0` tag and the corresponding [GitHub Release](https://github.com/qhlHelo/ai-native-foundation-oss/releases) establish the formal release of the approved and merged revision.
 
 - Public foundation derived from the frozen internal 4.3.1 reference. The byte-exact template, source manifests, original reference documents and core implementations remain unchanged.
 - Complete English and Simplified Chinese navigation and documentation with matching localized static architecture and animated workflow diagrams.
