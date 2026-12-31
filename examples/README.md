@@ -8,4 +8,4 @@ The script copies the exact frozen template to a fresh temporary directory, sets
 
 [Workflow animation](../docs/diagrams/flow.gif) · [Vector animation](../docs/diagrams/flow.svg) · [Verification](../docs/verification.md)
 
-This does not contact native agents, models, accounts, or a publishing service. Nothing is written into the repository's template or into other workbenches.
+This does not contact native agents, models, accounts, or a publishing service. Nothing is written into the repository's template or into other workbenches. To preserve program behavior, commands and output retain their original technical identifiers and English logs.
