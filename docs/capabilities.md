@@ -1,5 +1,7 @@
 # Capability, condition & evidence matrix
 
+[简体中文](capabilities.zh-CN.md) · [English home](../README.md)
+
 The distinctions below are essential to using the reference responsibly. "Verified" here is not a claim of deployment, model quality, or authorization to execute an external effect.
 
 | Capability | Prerequisite / boundary | Evidence level |
@@ -19,7 +21,7 @@ The distinctions below are essential to using the reference responsibly. "Verifi
 
 ## Verified scope
 
-The frozen template is distributed with historical offline evidence. The public candidate reruns the 30 tests on an isolated copy of the exact template and runs a public-facing demo separately. [Actual verification record](../VERIFICATION.json).
+The frozen template is distributed with historical offline evidence. The public candidate reruns the 30 tests on an isolated copy of the exact template and runs a public-facing demo separately. [Verification explained](verification.md) · [Machine-readable receipt](../VERIFICATION.json).
 
 No new model API call, native workbench message, production task, deployment, asset archive, user approval, or public publishing action is executed by either verification command. Do not infer token savings or latency from offline tests.
 

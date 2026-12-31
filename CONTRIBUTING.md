@@ -1,5 +1,7 @@
 # Contributing
 
+[简体中文](CONTRIBUTING.zh-CN.md) · [English home](README.md)
+
 Make one independently valuable change at a time. This project uses local-first engineering and ordinary Git pull requests. We do not create dummy pull requests or manufacture contribution history.
 
 1. Open an issue or clearly define the problem, affected scope, acceptance conditions, and what is out of scope.

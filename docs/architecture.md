@@ -1,5 +1,7 @@
 # Architecture: one local source of truth
 
+[简体中文](architecture.zh-CN.md) · [English home](../README.md)
+
 The reference architecture treats a project as a versioned set of contracts, not as an ever-growing conversation. Its native-first design separates the **decision**, the **runtime executing it**, and the **local evidence validating it**.
 
 ![Layered architecture](diagrams/architecture.svg)
@@ -25,6 +27,8 @@ The model interprets the task via the coordinator. The deterministic compiler re
 5. Deliver the authorized local candidate, not an external publication or a business sign-off. Review and approval remain distinct.
 6. Retain protected originals locally. Build and verify only the required index metadata, and commit non-sensitive specs/metadata to a private or public repository as appropriate; no automatic pushing occurs.
 
+[Workflow animation](diagrams/flow.gif) · [Vector animation](diagrams/flow.svg)
+
 ## Failure, revision and gates
 
 - An intent without confirmed admission is `HOLD_UNKNOWN_INTENT_DO_NOT_RESEND`; reconcile the original attempt using the actual source before proceeding.
@@ -34,7 +38,7 @@ The model interprets the task via the coordinator. The deterministic compiler re
 - The independent review and external release gates intentionally hold. There is no production-grade independent identity service or authorized publishing adapter in this core.
 - File-level constraints help validation; they are not an operating-system sandbox. The true runtime permission and actual independence of any reviewer require additional verification.
 
-See [runtime conditions and tested capabilities](capabilities.md), the [original specifications](../README.zh-CN.md) and the [offline demo](../examples/offline_demo.py).
+See [runtime conditions and tested capabilities](capabilities.md), the [reference specifications and source guide](reference-overview.md) and the [offline demo instructions](../examples/README.md).
 
 ## Public/private split
 

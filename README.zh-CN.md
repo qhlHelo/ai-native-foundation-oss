@@ -2,9 +2,9 @@
 
 **以真实工程成果为中心，本地优先，原生执行，证据驱动。** 不额外引入常驻大模型调度服务。业务状态留在版本化工程，需求驱动动态计划，执行端保留真实身份与原生权限。
 
-[English](README.md) · [架构说明](docs/architecture.md) · [能力和验证边界](docs/capabilities.md)
+[English](README.md) · [架构说明](docs/architecture.zh-CN.md) · [能力和验证边界](docs/capabilities.zh-CN.md) · [贡献与 PR](CONTRIBUTING.zh-CN.md) · [验证说明](docs/verification.zh-CN.md)
 
-![架构图：需求、动态计划、本地控制器、原生接力与成果留存](docs/diagrams/architecture.svg)
+![架构图：需求、动态计划、本地控制器、原生接力与成果留存](docs/diagrams/architecture.zh-CN.svg)
 
 ## 核心价值
 
@@ -25,22 +25,16 @@ python3 -I -B examples/offline_demo.py
 python3 -I -B scripts/verify.py
 ```
 
-第一条执行实际四节点动态计划：确定范围、制作、机器验证、交付本地结果；包含“效果未知不重复执行”的 HOLD 演示与同一回执的幂等复验。完全使用合成数据和临时工作台，不触发任何模型或远端。第二条核对冻结清单并运行原有 30 项离线测试。
+第一条执行实际四节点动态计划：确定范围、制作、机器验证、交付本地结果；包含“效果未知不重复执行”的 HOLD 演示与同一回执的幂等复验。完全使用合成数据和临时工作台，不触发任何模型或远端。第二条核对冻结清单并运行原有 30 项离线测试。参阅[离线演示中文说明](examples/README.zh-CN.md)。
 
-[查看动态演示](docs/diagrams/flow.gif) · [矢量动画](docs/diagrams/flow.svg)
+[查看动态演示](docs/diagrams/flow.zh-CN.gif) · [矢量动画](docs/diagrams/flow.zh-CN.svg)
 
 ## 如何用于真实工程
 
-复制 [模板](template/README.md) 到独立工程，调整项目身份、角色、专业标准及能力。实际用户需求和权限确定后才在本地登记真实运行绑定；在原协调者会话按需生成计划并核验接件、产物、回执。正式独审、本人验收及对外发布各自独立；缺少真实审批或可验证效果时明确停止。模板初始未绑定，不能直接派工。
+复制[完整模板](docs/reference-overview.zh-CN.md#工程模板) 到独立工程，调整项目身份、角色、专业标准及能力。实际用户需求和权限确定后才在本地登记真实运行绑定；在原协调者会话按需生成计划并核验接件、产物、回执。正式独审、本人验收及对外发布各自独立；缺少真实审批或可验证效果时明确停止。模板初始未绑定，不能直接派工。
 
-4.3.1 保留 4.3.0 的控制器、动态计划编译器和资产索引实现，补充成果留存与轻量 Git 索引规范。当前 GitHub 仓库的英文说明、图示、示例与验证入口是独立公共包装，不是声称底层另一个已发布版本。真实项目的运行时、专业质量、跨设备闭环与平台发布能力不由 30 项离线测试保证。
+4.3.1 保留 4.3.0 的控制器、动态计划编译器和资产索引实现，补充成果留存与轻量 Git 索引规范。当前 GitHub 仓库的中英文说明、图示、示例与验证入口是独立公共包装，不是声称底层另一个已发布版本。真实项目的运行时、专业质量、跨设备闭环与平台发布能力不由 30 项离线测试保证。
 
-原始参考文档：
+[来源参考与工程模板](docs/reference-overview.zh-CN.md) 汇总 5 份原始架构、重构、协作及版本留存规范；冻结原文、机器字段与代码不因语言切换而改变。
 
-- [4.3.0 独立基础架构规范](docs/reference/01-AI-Native-4.3.0-独立基础架构规范.md)
-- [4.3.0 实操与重构手册](docs/reference/02-AI-Native-4.3.0-实操与重构手册.md)
-- [4.3.0 Codex-Orca 协作参考（历史观测，非自动安装指南）](docs/reference/03-AI-Native-4.3.0-Codex-Orca-协作最佳实践.md)
-- [4.3.1 成果留存与 Git 索引规范](docs/reference/04-AI-Native-4.3.1-成果留存与Git索引规范.md)
-- [4.3.1 跨工作台闭环与接口演进补充规范](docs/reference/05-AI-Native-4.3.1-跨工作台闭环与接口演进补充规范.md)
-
-[架构说明](docs/architecture.md) · [贡献与 PR](CONTRIBUTING.md) · [测试证据](VERIFICATION.json) · [MIT 许可](LICENSE) · [来源与声明](NOTICE.md)
+[架构说明](docs/architecture.zh-CN.md) · [贡献与 PR](CONTRIBUTING.zh-CN.md) · [验证说明](docs/verification.zh-CN.md) · [MIT 许可证原文](LICENSE) · [来源与声明](NOTICE.zh-CN.md)

@@ -4,7 +4,7 @@
 
 A small, reusable reference architecture that makes work reproducible: explicit requirements, dynamic plans, constrained agent roles, file-backed execution evidence, and versioned local delivery. Start with offline Python, not another always-on model scheduler.
 
-[简体中文](README.zh-CN.md) · [Architecture](docs/architecture.md) · [Quick start](#quick-start) · [Capability matrix](docs/capabilities.md) · [Contributing](CONTRIBUTING.md)
+[简体中文](README.zh-CN.md) · [Architecture](docs/architecture.md) · [Quick start](#quick-start) · [Capability matrix](docs/capabilities.md) · [Contributing](CONTRIBUTING.md) · [Verification](docs/verification.md)
 
 ![Architecture showing the request, plan, controller, evidence and optional runtime interfaces](docs/diagrams/architecture.svg)
 
@@ -42,17 +42,17 @@ The verification command checks the immutable source manifest and runs all **30*
 | Asset index | 2 |
 | Retention index | 4 |
 
-The historical release recorded zero native/model calls; the current candidate's verification is recorded separately in [candidate receipt](VERIFICATION.json). These are deterministic template tests. They do not prove a real provider's permissions, cross-device rendering, professional acceptance, platform publishing, recovery after arbitrary crash, or all business integrations.
+The historical release recorded zero native/model calls; the current candidate's verification is recorded separately in [verification explained](docs/verification.md) ([machine-readable receipt](VERIFICATION.json)). These are deterministic template tests. They do not prove a real provider's permissions, cross-device rendering, professional acceptance, platform publishing, recovery after arbitrary crash, or all business integrations.
 
 ## Start a real workbench
 
-1. Copy the whole [template](template/README.md) to a new directory; do not alter this versioned source.
+1. Copy the whole [template](docs/reference-overview.md#template) to a new directory; do not alter this versioned source.
 2. Set a new project ID consistently across project, capability and workflow contracts. Adapt roles, domain specifications, capability gates and example workflows to your **actual** project.
 3. Choose an authorized runtime only when actual identity and permissions are available. Keep real bindings under ignored `.local/`; the shipped placeholders are deliberately unbound. Use a live, version-matched interface only after verifying its scope and admission/completion evidence.
 4. Under the original coordinator, write the real requirement and candidate plan. Compile only the plan the user has actually selected where choice is required. Use each returned controller path, not guessed paths or arbitrary hidden context.
 5. Separate technical evidence, domain-quality acceptance, owner confirmation and external action. Record verified non-sensitive metadata in Git; retain original assets and protected receipts locally.
 
-See [architecture and adaptation](docs/architecture.md), [runtime boundaries](docs/capabilities.md) and the frozen reference specifications.
+See the [offline demo instructions](examples/README.md), [architecture and adaptation](docs/architecture.md), [runtime boundaries](docs/capabilities.md) and the [reference specifications and template guide](docs/reference-overview.md).
 
 ## Repository map
 
