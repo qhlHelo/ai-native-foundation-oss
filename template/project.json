@@ -1,0 +1,16 @@
+{
+  "schema": "workbench-project/1",
+  "project_id": "workbench",
+  "coordinator_role": "coordinator",
+  "spec_refs": [
+    "specs/workbench.md"
+  ],
+  "workflow_ref": "workflow.json",
+  "runtime_binding": {
+    "selected": "unbound",
+    "registry_ref": "runtime-bindings.json"
+  },
+  "local_first": true,
+  "planning_mode": "dynamic",
+  "capability_registry_ref": "capability-registry.json"
+}

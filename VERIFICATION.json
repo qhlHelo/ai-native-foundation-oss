@@ -1,0 +1,41 @@
+{
+  "schema": "ai-native-public-verification/1",
+  "candidate_source_version": "4.3.1",
+  "verified_at": "2026-12-31T12:15:41.466169+00:00",
+  "environment": {
+    "os": "Darwin",
+    "python": "3.14.6",
+    "architecture": "arm64"
+  },
+  "source_manifest_entries": 37,
+  "reference_documents": 5,
+  "results": [
+    {
+      "command": "python3 -I -B examples/offline_demo.py",
+      "exit": 0,
+      "actual_result": "2 distinct colors; 4 immutable completion receipts; unknown intent HOLD and identical completion replay verified"
+    },
+    {
+      "command": "python3 -I -B scripts/verify.py",
+      "exit": 0,
+      "tests": {
+        "dynamic_plan": 11,
+        "offline_controller": 13,
+        "asset_index": 2,
+        "retention_index": 4
+      },
+      "total": 30
+    }
+  ],
+  "static_checks": {
+    "files": 59,
+    "relative_links": 40,
+    "svg": 2,
+    "gif_frames": 6
+  },
+  "visual_review": "Rendered both SVG files and viewed the static architecture, workflow and GIF HOLD frame; six GIF frames and SVG XML validated. Minor text spacing adjusted in SVG.",
+  "native_or_model_calls": 0,
+  "external_side_effects": false,
+  "business_acceptance": false,
+  "limitations": "macOS offline verification only; no real runtime, independent review, cross-host, Windows, publishing, or new rendering validation. Original source documentation includes historical vendor version observations; these are not current support guarantees."
+}

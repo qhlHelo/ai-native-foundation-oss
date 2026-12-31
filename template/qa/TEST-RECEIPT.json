@@ -1,0 +1,75 @@
+{
+  "schema": "workbench-template-qa/1",
+  "architecture_version": "4.3",
+  "verified_at": "2026-12-29T17:12:28.257158+00:00",
+  "scope": "REAL_OFFLINE_FILES_AND_RECEIPTS_ONLY",
+  "results": [
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "qa/test_dynamic_plan.py"
+      ],
+      "exit": 0,
+      "tests": 11,
+      "output_sha256": "cb027adbcec0a6a3101b2ff6b4928ea01a0b74ac23912a69b795350e0df6ea87",
+      "verified_output_tail": "DYNAMIC_OFFLINE_E2E: two selected actual projections, distinct production order, 14 receipt-backed nodes, same verified uppercase/lowercase files; zero native calls"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "qa/test_offline.py"
+      ],
+      "exit": 0,
+      "tests": 13,
+      "output_sha256": "d280e1ac58f433cab16566d974e2a61a7346263b5d73708101764670ea1ea752",
+      "verified_output_tail": "OFFLINE_E2E: actual local output count=2; 4 stages / 3 roles, 12 immutable events, zero native calls; receipt SHA 77b5cfe9c42a8bd07588df8c03ec0deb00edad1583ea4d1cdb4bc20f8849a964"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_asset_index.py",
+        "-v"
+      ],
+      "exit": 0,
+      "tests": 2,
+      "output_sha256": "e6a05f5ab778f04ed7f1d2ac6c711e3a139293a9552c8685bc3b51d931e6ced6",
+      "verified_output_tail": ""
+    }
+  ],
+  "source_pins": {
+    "controller.py": "1d2fd287f4ed0876fdccc4a413e69cce6b02d720e52ced1178f7120eeaec2b5a",
+    "dynamic_plan.py": "bde3c3fc3f6a927e5ae5ec7026d0e521b1c8a5a4f10cf9a23adadbee90f80e56",
+    "capability-registry.json": "0e37c95d7d3f614ebbe0c82f3e8bfa1f8860f7faa6bbd26b2689a60857e73600",
+    "qa/test_dynamic_plan.py": "80532041da9393c4a3ae858abf57a19458b60f65fe940578ecff64a479df34a1",
+    "qa/test_offline.py": "01195eee001f774248dc65e7499e659a81b05aa6c567245d8b322c4697dbab5e",
+    "tools/test_asset_index.py": "d57510cef42a682f01a3316a8e88e67684c8826b62098d81e528b24fa82e6bd1"
+  },
+  "actual_selected_workflow_chains": 2,
+  "actual_dynamic_offline_completed_nodes": 14,
+  "native_or_model_calls": 0,
+  "business_activation": false,
+  "replan": "UNCHANGED_COMPLETED_RECEIPTS_FENCED_OLD_AND_NEW_HOLD; cross-revision activation not implemented",
+  "original_4_2_unchanged": {
+    "template_manifest_sha256": "1b135f53f56bb6f17d3d73eb837ca7712f1e67fb29a45dd8ea1b2e1d22dafcfa",
+    "entries": 26,
+    "document_and_zip_sha256": {
+      "01-AI-Native-4.2.0-独立基础架构规范.md": "6845ea87d737991fc91b668f6f3c09aaa8c2f520d58b60bf806a39c4556aee2e",
+      "02-AI-Native-4.2.0-实操与重构手册.md": "d7e66ed371a78e677f2b1ac4fadef103ea6582f49e8daef81d2211f18e19be8f",
+      "03-AI-Native-4.2.0-Codex-Orca-协作最佳实践.md": "89c86cbf6ecd3a3a1adafc094db8c525528874ea21904a9c443824753b51c21d",
+      "AI-Native-4.2.0-独立方案与可复刻模板.zip": "1ca152f3f4155b2fb21d29b849845d1ae2dfdca320d93bffc65f8af522429619"
+    }
+  },
+  "clean_template": "unbound empty runtime registrations/assets/runs, no private IDs, historical task payloads, old project paths or native dispatch"
+}

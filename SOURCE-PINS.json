@@ -1,0 +1,41 @@
+{
+  "schema": "ai-native-public-source-pins/1",
+  "source_version": "4.3.1",
+  "scope": "byte-exact template and source references plus new public wrappers",
+  "template_manifest_sha256": "68ff0fdcb53fb30149c2f43797102737463cfed27701ffa721a6a4bc2a093730",
+  "template_manifest_entries": 37,
+  "historical_archive_sha256": "1cd828f2f76ed7f8a456d29f44164ecfa5ce4de7dba87262c6f8cef39f5bf259",
+  "historical_archive_included": false,
+  "unchanged_runtime": {
+    "controller.py": "1d2fd287f4ed0876fdccc4a413e69cce6b02d720e52ced1178f7120eeaec2b5a",
+    "dynamic_plan.py": "bde3c3fc3f6a927e5ae5ec7026d0e521b1c8a5a4f10cf9a23adadbee90f80e56",
+    "tools/asset_index.py": "efd5f40a7e3eee2d6c8144868c83bd52a57fd61d64270ff1bb44fc63aeffc07d"
+  },
+  "reference_documents": [
+    {
+      "path": "docs/reference/01-AI-Native-4.3.0-独立基础架构规范.md",
+      "sha256": "ebb4bc2a867bc8b5563915a46d5571fdbdbc0769ebebff9c327e3ab9936fca94",
+      "scope": "inherited baseline reference"
+    },
+    {
+      "path": "docs/reference/02-AI-Native-4.3.0-实操与重构手册.md",
+      "sha256": "04abd5220d26e94db272c33c79bf3b0fcb4c554f607062a8431ebcdb5375a88a",
+      "scope": "inherited baseline reference"
+    },
+    {
+      "path": "docs/reference/03-AI-Native-4.3.0-Codex-Orca-协作最佳实践.md",
+      "sha256": "c941a3a90459e5460f2a3fa2dc95286ef5b8948ff8d8a67fecb720e16f7e695b",
+      "scope": "inherited baseline reference"
+    },
+    {
+      "path": "docs/reference/04-AI-Native-4.3.1-成果留存与Git索引规范.md",
+      "sha256": "a9dd748aa51a76a7c180507cd9d8778cf1ae1fb8717d3e30325b18a8af48c7b6",
+      "scope": "inherited baseline reference"
+    },
+    {
+      "path": "docs/reference/05-AI-Native-4.3.1-跨工作台闭环与接口演进补充规范.md",
+      "sha256": "e6e0f50c79af6b0d1761f632bccdb6d93db583137818f52e683ac1674298c839",
+      "scope": "subsequent interface supplement"
+    }
+  ]
+}

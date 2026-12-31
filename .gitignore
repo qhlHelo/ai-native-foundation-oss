@@ -1,0 +1,14 @@
+**/__pycache__/
+*.py[cod]
+.DS_Store
+**/.local/
+**/local/
+**/credentials/
+**/secrets/
+**/.env
+**/.env.*
+**/private/
+**/private-media/
+**/output/
+**/runs/*
+!template/runs/.gitkeep

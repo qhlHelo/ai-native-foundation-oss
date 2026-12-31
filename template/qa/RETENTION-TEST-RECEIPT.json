@@ -1,0 +1,64 @@
+{
+  "schema": "workbench-template-qa/1",
+  "architecture_version": "4.3.1",
+  "scope": "OFFLINE_TEMPLATE_AND_METADATA_RETENTION_ONLY",
+  "verified_at": "2026-12-29T17:58:04.802466+00:00",
+  "results": [
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "qa/test_dynamic_plan.py"
+      ],
+      "exit": 0,
+      "tests": 11,
+      "output_sha256": "59c338ee42909e0a678993974c08e41502fb25cdfa33fd02695d3baa5aa7a08a"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "qa/test_offline.py"
+      ],
+      "exit": 0,
+      "tests": 13,
+      "output_sha256": "3c6eb915d8b085bc751ffb1ec1d5c8b97a87bd789092f88904edefb3d86dfe5e"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_asset_index.py",
+        "-v"
+      ],
+      "exit": 0,
+      "tests": 2,
+      "output_sha256": "e6a05f5ab778f04ed7f1d2ac6c711e3a139293a9552c8685bc3b51d931e6ced6"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "tools/test_retention_index.py"
+      ],
+      "exit": 0,
+      "tests": 4,
+      "output_sha256": "69caba01e9eddfc21d11f5ff1f7a706aab74bb5883a8cd39b62031f72a426a4b"
+    }
+  ],
+  "total": 30,
+  "native_or_model_calls": 0,
+  "business_activation": false,
+  "archive_or_migration_performed": false,
+  "original_4_3_0_unchanged": true
+}

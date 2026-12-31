@@ -1,0 +1,10 @@
+{
+  "schema": "workbench-workflow/1",
+  "project_id": "workbench",
+  "nodes": [
+    {"id":"intake","role":"coordinator","requires":[],"outputs":[{"path":"brief.md","kind":"utf8-text"}],"output_mode":"text-return","gate":"owner_scope"},
+    {"id":"produce","role":"producer","requires":["intake"],"outputs":[{"path":"result.md","kind":"utf8-text"}],"output_mode":"text-return","gate":"artifact_evidence"},
+    {"id":"verify","role":"verifier","requires":["produce"],"outputs":[{"path":"verification.md","kind":"utf8-text"}],"output_mode":"text-return","gate":"artifact_evidence"},
+    {"id":"deliver_local","role":"coordinator","requires":["verify"],"outputs":[{"path":"delivery.md","kind":"utf8-text"}],"output_mode":"text-return","gate":"local_delivery"}
+  ]
+}

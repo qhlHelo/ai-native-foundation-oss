@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "project_id",
+    "capabilities"
+  ],
+  "properties": {
+    "schema": {
+      "const": "workbench-capability-registry/1"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+    },
+    "capabilities": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "roles",
+          "gate",
+          "output_modes",
+          "inputs",
+          "outputs",
+          "required_ancestor_gates",
+          "proof_relations"
+        ],
+        "properties": {
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+            },
+            "uniqueItems": true
+          },
+          "gate": {
+            "enum": [
+              "owner_scope",
+              "artifact_evidence",
+              "local_delivery",
+              "independent_review",
+              "external_release"
+            ]
+          },
+          "output_modes": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "text-return",
+                "scoped-file"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "inputs": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "type",
+                "required",
+                "allow_external"
+              ],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "required": {
+                  "type": "boolean"
+                },
+                "allow_external": {
+                  "type": "boolean"
+                }
+              }
+            }
+          },
+          "outputs": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "type",
+                "kinds"
+              ],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "kinds": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "utf8-text",
+                      "file"
+                    ]
+                  },
+                  "uniqueItems": true
+                }
+              }
+            }
+          },
+          "required_ancestor_gates": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "owner_scope",
+                "artifact_evidence",
+                "local_delivery",
+                "independent_review",
+                "external_release"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "proof_relations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "evidence_input",
+                "subject_input",
+                "evidence_subject_port"
+              ],
+              "properties": {
+                "evidence_input": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "subject_input": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "evidence_subject_port": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                }
+              }
+            }
+          }
+        }
+      },
+      "minProperties": 1
+    }
+  }
+}

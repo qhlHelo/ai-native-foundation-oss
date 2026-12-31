@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Workbench project",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "project_id",
+    "coordinator_role",
+    "spec_refs",
+    "workflow_ref",
+    "runtime_binding",
+    "local_first",
+    "planning_mode",
+    "capability_registry_ref"
+  ],
+  "properties": {
+    "schema": {
+      "const": "workbench-project/1"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+    },
+    "coordinator_role": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+    },
+    "spec_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "workflow_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime_binding": {
+      "type": "object",
+      "required": [
+        "selected",
+        "registry_ref"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "selected": {
+          "type": "string",
+          "enum": [
+            "unbound",
+            "codex-desktop",
+            "codex-cli",
+            "offline-test"
+          ]
+        },
+        "registry_ref": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "local_first": {
+      "const": true
+    },
+    "planning_mode": {
+      "const": "dynamic"
+    },
+    "capability_registry_ref": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

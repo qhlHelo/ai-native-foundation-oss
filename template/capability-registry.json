@@ -1,0 +1,146 @@
+{
+  "schema": "workbench-capability-registry/1",
+  "project_id": "workbench",
+  "capabilities": {
+    "scope": {
+      "roles": [
+        "coordinator"
+      ],
+      "gate": "owner_scope",
+      "output_modes": [
+        "text-return"
+      ],
+      "inputs": {},
+      "outputs": {
+        "scope": {
+          "type": "owner-scope-evidence",
+          "kinds": [
+            "utf8-text"
+          ]
+        }
+      },
+      "required_ancestor_gates": [],
+      "proof_relations": []
+    },
+    "produce": {
+      "roles": [
+        "producer"
+      ],
+      "gate": "artifact_evidence",
+      "output_modes": [
+        "text-return",
+        "scoped-file"
+      ],
+      "inputs": {
+        "scope": {
+          "type": "owner-scope-evidence",
+          "required": true,
+          "allow_external": false
+        },
+        "previous": {
+          "type": "work-product",
+          "required": false,
+          "allow_external": false
+        },
+        "source": {
+          "type": "source-material",
+          "required": false,
+          "allow_external": true
+        }
+      },
+      "outputs": {
+        "result": {
+          "type": "work-product",
+          "kinds": [
+            "utf8-text",
+            "file"
+          ]
+        }
+      },
+      "required_ancestor_gates": [
+        "owner_scope"
+      ],
+      "proof_relations": []
+    },
+    "verify": {
+      "roles": [
+        "verifier"
+      ],
+      "gate": "artifact_evidence",
+      "output_modes": [
+        "text-return",
+        "scoped-file"
+      ],
+      "inputs": {
+        "scope": {
+          "type": "owner-scope-evidence",
+          "required": true,
+          "allow_external": false
+        },
+        "work": {
+          "type": "work-product",
+          "required": true,
+          "allow_external": false
+        }
+      },
+      "outputs": {
+        "report": {
+          "type": "verification-report",
+          "kinds": [
+            "utf8-text",
+            "file"
+          ]
+        }
+      },
+      "required_ancestor_gates": [
+        "owner_scope"
+      ],
+      "proof_relations": []
+    },
+    "deliver_local": {
+      "roles": [
+        "coordinator"
+      ],
+      "gate": "local_delivery",
+      "output_modes": [
+        "text-return"
+      ],
+      "inputs": {
+        "scope": {
+          "type": "owner-scope-evidence",
+          "required": true,
+          "allow_external": false
+        },
+        "work": {
+          "type": "work-product",
+          "required": true,
+          "allow_external": false
+        },
+        "verification": {
+          "type": "verification-report",
+          "required": true,
+          "allow_external": false
+        }
+      },
+      "outputs": {
+        "delivery": {
+          "type": "local-delivery-report",
+          "kinds": [
+            "utf8-text"
+          ]
+        }
+      },
+      "required_ancestor_gates": [
+        "owner_scope",
+        "artifact_evidence"
+      ],
+      "proof_relations": [
+        {
+          "evidence_input": "verification",
+          "subject_input": "work",
+          "evidence_subject_port": "work"
+        }
+      ]
+    }
+  }
+}

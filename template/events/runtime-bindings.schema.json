@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private runtime navigation registration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "project_id",
+    "adapter",
+    "roles"
+  ],
+  "properties": {
+    "schema": {
+      "const": "workbench-runtime-bindings/1"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+    },
+    "adapter": {
+      "type": "string",
+      "enum": [
+        "unbound",
+        "codex-desktop",
+        "codex-cli",
+        "offline-test"
+      ]
+    },
+    "roles": {
+      "type": "object",
+      "additionalProperties": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "thread_id",
+              "host_id"
+            ],
+            "properties": {
+              "thread_id": {
+                "type": "string",
+                "format": "uuid"
+              },
+              "host_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "actor",
+              "session_id"
+            ],
+            "properties": {
+              "actor": {
+                "type": "string",
+                "minLength": 1
+              },
+              "session_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "actor"
+            ],
+            "properties": {
+              "actor": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

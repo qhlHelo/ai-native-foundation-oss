@@ -1,0 +1,6 @@
+{
+  "schema": "workbench-runtime-bindings/1",
+  "project_id": "workbench",
+  "adapter": "unbound",
+  "roles": {}
+}

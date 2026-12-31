@@ -1,0 +1,3 @@
+# AI Native Foundation — public reference
+
+Read the root README and relevant source contract on demand. Keep this reference separate from real production tasks. Do not load private project history, store credentials, record actual native session bindings, upload media, or start native/model calls in the default workbench. All examples and tests use synthetic fixtures. Preserve the frozen template; propose a new version and manifest if a genuine core change is needed. Follow [CONTRIBUTING.md](CONTRIBUTING.md). Real user permission and native system identity are separate from any file or plan. No auto-merge, auto-publish or background scheduler.
