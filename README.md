@@ -1,5 +1,7 @@
 # AI Native Foundation
 
+**Public edition: v1.0.0** (candidate until approved, merged and released) · **Internal frozen source: 4.3.1**. [Public version policy and release notes](CHANGELOG.md) · [VERSION](VERSION).
+
 **Local-first orchestration for reliable agent work.**
 
 A small, reusable reference architecture that makes work reproducible: explicit requirements, dynamic plans, constrained agent roles, file-backed execution evidence, and versioned local delivery. Start with offline Python, not another always-on model scheduler.
@@ -42,7 +44,7 @@ The verification command checks the immutable source manifest and runs all **30*
 | Asset index | 2 |
 | Retention index | 4 |
 
-The historical release recorded zero native/model calls; the current candidate's verification is recorded separately in [verification explained](docs/verification.md) ([machine-readable receipt](VERIFICATION.json)). These are deterministic template tests. They do not prove a real provider's permissions, cross-device rendering, professional acceptance, platform publishing, recovery after arbitrary crash, or all business integrations.
+The frozen source recorded zero native/model calls; the initial public source snapshot verification is recorded separately in [verification explained](docs/verification.md) ([machine-readable receipt](VERIFICATION.json)). These are deterministic template tests. They do not prove a real provider's permissions, cross-device rendering, professional acceptance, platform publishing, recovery after arbitrary crash, or all business integrations.
 
 ## Start a real workbench
 

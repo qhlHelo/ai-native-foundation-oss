@@ -2,7 +2,7 @@
 
 [简体中文](reference-overview.zh-CN.md) · [English home](../README.md)
 
-The original references and released template remain unchanged for reproducibility. Their original text is predominantly Chinese; the English [architecture overview](architecture.md), [capability matrix](capabilities.md), [demo guide](../examples/README.md) and [verification explanation](verification.md) are the public-facing guides. The linked originals are preserved source documents, not automatically translated or updated contracts.
+The original references and released template remain unchanged for reproducibility. Their original text is predominantly Chinese; the English [architecture overview](architecture.md), [capability matrix](capabilities.md), [demo guide](../examples/README.md) and [verification explanation](verification.md) are the public-facing guides. The linked originals are preserved source documents, not automatically translated or updated contracts. The [public version policy](../CHANGELOG.md) explains the independent public release line and the retained internal source snapshot.
 
 | Source document | English description |
 |---|---|

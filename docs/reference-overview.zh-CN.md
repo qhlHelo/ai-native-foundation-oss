@@ -2,7 +2,7 @@
 
 [English](reference-overview.md) · [简体中文首页](../README.zh-CN.md)
 
-为保证可复验性，原始参考资料与已发布模板保持不变。它们以中文原文为主；公开说明提供[架构概述](architecture.zh-CN.md)、[能力矩阵](capabilities.zh-CN.md)、[演示说明](../examples/README.zh-CN.md)和[验证说明](verification.zh-CN.md)。链接到的原文为留存的来源依据，不因界面语言自动翻译或升级底层契约。
+为保证可复验性，原始参考资料与已发布模板保持不变。它们以中文原文为主；公开说明提供[架构概述](architecture.zh-CN.md)、[能力矩阵](capabilities.zh-CN.md)、[演示说明](../examples/README.zh-CN.md)和[验证说明](verification.zh-CN.md)。链接到的原文为留存的来源依据，不因界面语言自动翻译或升级底层契约。[公开版本策略](../CHANGELOG.zh-CN.md)说明独立的公开发行版本线及保留的内部来源快照。
 
 | 来源文档 | 内容 |
 |---|---|

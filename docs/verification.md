@@ -2,7 +2,7 @@
 
 [简体中文](verification.zh-CN.md) · [English home](../README.md)
 
-The immutable [public-candidate verification receipt](../VERIFICATION.json) records the original public 4.3.1 candidate verification, not every future documentation PR. It is machine-readable English; no field names or test output are translated. For the exact source-manifest hashes and reference documents see [source pins](../SOURCE-PINS.json).
+The immutable [public-candidate verification receipt](../VERIFICATION.json) records the initial public-repository source snapshot (internal source 4.3.1) verification, not every future documentation PR. It is machine-readable English; no field names or test output are translated. For the exact source-manifest hashes and reference documents see [source pins](../SOURCE-PINS.json).
 
 | Check | Recorded result |
 |---|---|
